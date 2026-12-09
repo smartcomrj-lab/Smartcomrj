@@ -407,6 +407,22 @@
                     <div id="hero-highlights-grid" class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
                         <!-- Preenchido via SITE_CONFIG -->
                     </div>
+
+                    <!-- Vídeo real de manutenção SMARTCOM -->
+                    <div class="mt-7 overflow-hidden rounded-3xl border border-slate-200 dark:border-slate-700 bg-slate-950 shadow-xl shadow-slate-900/10">
+                        <div class="flex items-center gap-2 px-4 py-3 text-left">
+                            <span class="flex h-7 w-7 items-center justify-center rounded-full bg-royal-700 text-white"><i class="fa-solid fa-play text-[10px]"></i></span>
+                            <div>
+                                <p class="text-xs font-extrabold tracking-wide text-white">Por dentro de um reparo SMARTCOM</p>
+                                <p class="text-[10px] text-slate-300">Um pouco do nosso processo técnico</p>
+                            </div>
+                        </div>
+                        <div class="aspect-video w-full overflow-hidden bg-slate-950">
+                            <video class="h-full w-full object-contain" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo de cortes de uma troca de bateria de iPhone realizada pela SMARTCOM, sem áudio">
+                                <source src="assets/smartcom-processo-tecnico.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- Coluna Direita: Simulador Interativo "Monte seu orçamento" -->
@@ -469,6 +485,20 @@
                             </select>
                         </div>
 
+                        <div id="sim-premium-note" class="hidden mb-4 rounded-xl border border-royal-200 dark:border-royal-800 bg-royal-50 dark:bg-royal-950/50 p-3.5 text-xs text-royal-900 dark:text-royal-200 leading-relaxed">
+                            <div class="flex items-start gap-2"><i class="fa-solid fa-gem mt-0.5"></i><p><strong>Peças premium:</strong> a troca de tela é realizada com tela premium e a troca de bateria utiliza bateria premium. A opção escolhida será identificada na sua solicitação.</p></div>
+                        </div>
+                        <div class="mb-4 rounded-xl border border-slate-200 dark:border-slate-700 p-3.5">
+                            <label class="flex items-center gap-2.5 text-sm font-semibold text-slate-800 dark:text-slate-200 cursor-pointer">
+                                <input id="sim-multiple-issues" type="checkbox" class="w-4 h-4 accent-blue-700">
+                                Tenho mais de um problema e quero resolver tudo
+                            </label>
+                            <div id="sim-extra-issues-wrap" class="hidden mt-3">
+                                <label for="sim-extra-issues" class="block text-xs font-semibold text-slate-600 dark:text-slate-300 mb-2">Conte quais são os outros problemas</label>
+                                <textarea id="sim-extra-issues" rows="3" placeholder="Ex.: além da tela quebrada, o aparelho também não está carregando..." class="w-full px-3.5 py-3 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-royal-700"></textarea>
+                            </div>
+                        </div>
+
                         <!-- Aviso Dinâmico: MacBook a domicílio -->
                         <div id="sim-macbook-notice" class="hidden mb-4 p-3.5 rounded-xl bg-blue-50 dark:bg-royal-950/80 border border-royal-200 dark:border-royal-800 text-royal-900 dark:text-royal-200 text-xs leading-relaxed">
                             <div class="flex items-start gap-2.5">
@@ -524,62 +554,44 @@
     </section>
 
     <!-- =========================================================================
-         SEÇÃO DE SERVIÇOS COM FILTRO POR CATEGORIA
+         SERVIÇOS ESPECIALIZADOS — APRESENTAÇÃO CLEAN EM CAIXAS SEPARADAS
          ========================================================================= -->
     <section id="servicos" class="py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-10 reveal">
-                <span class="text-xs font-bold uppercase tracking-widest text-royal-700 dark:text-royal-400">Catálogo de Serviços</span>
-                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white mt-2 mb-4">
-                    Especialistas em iPhone, MacBook e iPad
-                </h2>
-                <p class="text-slate-600 dark:text-slate-400 text-base sm:text-lg">
-                    Peças premium de alta qualidade com garantia real de 3 meses em todos os serviços.
-                </p>
+            <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                <span class="text-xs font-bold uppercase tracking-widest text-royal-700 dark:text-royal-400">Atendimento especializado</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 dark:text-white mt-2 mb-4">Soluções técnicas para seu Apple</h2>
+                <p class="text-slate-600 dark:text-slate-400 text-base sm:text-lg">Entenda como funciona cada modalidade de atendimento. Consulte disponibilidade e prazo pelo WhatsApp.</p>
             </div>
-
-            <!-- Regras Importantes de Atendimento -->
-            <div class="grid md:grid-cols-2 gap-4 max-w-5xl mx-auto mb-10 reveal">
-                <div class="p-4 sm:p-5 rounded-2xl bg-royal-50 dark:bg-royal-950/70 border border-royal-200 dark:border-royal-800 flex items-start gap-3.5">
-                    <div class="w-9 h-9 rounded-xl bg-royal-700 text-white flex items-center justify-center shrink-0 mt-0.5">
-                        <i class="fa-solid fa-laptop text-sm"></i>
-                    </div>
-                    <div class="text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
-                        <strong class="font-bold text-royal-800 dark:text-royal-300 block mb-0.5">MacBook a Domicílio:</strong>
-                        Realizado <strong>apenas para troca de bateria e troca de tela</strong>. Demais reparos seguem para bancada técnica.
-                    </div>
-                </div>
-
-                <div class="p-4 sm:p-5 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/80 flex items-start gap-3.5">
-                    <div class="w-9 h-9 rounded-xl bg-amber-600 text-white flex items-center justify-center shrink-0 mt-0.5">
-                        <i class="fa-solid fa-microchip text-sm"></i>
-                    </div>
-                    <div class="text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
-                        <strong class="font-bold text-amber-900 dark:text-amber-300 block mb-0.5">iPad e Reparo de Placa:</strong>
-                        Precisam ser retirados (sistema leva e traz) e encaminhados para a <strong>bancada técnica para análise e diagnóstico</strong>.
-                    </div>
-                </div>
-            </div>
-
-            <!-- Botões de Filtro -->
-            <div class="flex flex-wrap items-center justify-center gap-2.5 mb-12" id="service-filters">
-                <button type="button" data-filter="Todos" class="filter-btn active px-5 py-2.5 rounded-xl font-semibold text-sm bg-royal-700 text-white shadow-md shadow-royal-700/20 transition-all">
-                    Todos os Serviços
-                </button>
-                <button type="button" data-filter="iPhone" class="filter-btn px-5 py-2.5 rounded-xl font-semibold text-sm bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-royal-700 transition-all">
-                    iPhone (7 ao 17 Pro Max)
-                </button>
-                <button type="button" data-filter="MacBook" class="filter-btn px-5 py-2.5 rounded-xl font-semibold text-sm bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-royal-700 transition-all">
-                    MacBook
-                </button>
-                <button type="button" data-filter="iPad" class="filter-btn px-5 py-2.5 rounded-xl font-semibold text-sm bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-royal-700 transition-all">
-                    iPad
-                </button>
-            </div>
-
-            <!-- Grid de Serviços -->
-            <div id="services-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
-                <!-- Preenchido via SITE_CONFIG -->
+            <div class="grid sm:grid-cols-2 gap-6 max-w-5xl mx-auto">
+                <article class="bg-white dark:bg-slate-900 rounded-3xl p-7 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl hover:border-royal-700/40 transition-all reveal">
+                    <div class="w-12 h-12 rounded-2xl bg-royal-700/10 text-royal-700 dark:text-royal-400 flex items-center justify-center mb-5"><i class="fa-solid fa-microchip text-xl"></i></div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-royal-700 dark:text-royal-400">Reparo avançado</span>
+                    <h3 class="font-display font-bold text-xl text-slate-900 dark:text-white mt-1 mb-3">Reparo de placa</h3>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Análise técnica de falhas na placa lógica. Fazemos um diagnóstico inicial em domicílio, quando possível; para executar o reparo, o aparelho é retirado e levado à bancada especializada.</p>
+                    <p class="mt-4 text-xs font-semibold text-slate-500 dark:text-slate-400"><i class="fa-solid fa-truck mr-2 text-royal-700"></i>Retirada e devolução combinadas.</p>
+                </article>
+                <article class="bg-white dark:bg-slate-900 rounded-3xl p-7 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl hover:border-royal-700/40 transition-all reveal">
+                    <div class="w-12 h-12 rounded-2xl bg-royal-700/10 text-royal-700 dark:text-royal-400 flex items-center justify-center mb-5"><i class="fa-solid fa-house-circle-check text-xl"></i></div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-royal-700 dark:text-royal-400">Atendimento delivery</span>
+                    <h3 class="font-display font-bold text-xl text-slate-900 dark:text-white mt-1 mb-3">Diagnóstico em domicílio</h3>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Vamos até você para avaliar o aparelho e entender o defeito. Quando a solução exigir estrutura de laboratório, explicamos a necessidade de retirada para a bancada antes de qualquer execução.</p>
+                    <p class="mt-4 text-xs font-semibold text-slate-500 dark:text-slate-400"><i class="fa-solid fa-location-dot mr-2 text-royal-700"></i>Em casa ou no trabalho, mediante disponibilidade.</p>
+                </article>
+                <article class="bg-white dark:bg-slate-900 rounded-3xl p-7 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl hover:border-royal-700/40 transition-all reveal">
+                    <div class="w-12 h-12 rounded-2xl bg-royal-700/10 text-royal-700 dark:text-royal-400 flex items-center justify-center mb-5"><i class="fa-solid fa-toolbox text-xl"></i></div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-royal-700 dark:text-royal-400">Leva e traz</span>
+                    <h3 class="font-display font-bold text-xl text-slate-900 dark:text-white mt-1 mb-3">Serviços em bancada</h3>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Alguns reparos precisam que o dispositivo seja retirado e encaminhado à bancada técnica. O prazo e a disponibilidade são informados após entendermos o modelo e o defeito.</p>
+                    <p class="mt-4 text-xs font-semibold text-slate-500 dark:text-slate-400"><i class="fa-regular fa-clock mr-2 text-royal-700"></i>Consulte o prazo pelo WhatsApp.</p>
+                </article>
+                <article class="bg-white dark:bg-slate-900 rounded-3xl p-7 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-xl hover:border-royal-700/40 transition-all reveal">
+                    <div class="w-12 h-12 rounded-2xl bg-royal-700/10 text-royal-700 dark:text-royal-400 flex items-center justify-center mb-5"><i class="fa-solid fa-tablet-screen-button text-xl"></i></div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-royal-700 dark:text-royal-400">Linha iPad</span>
+                    <h3 class="font-display font-bold text-xl text-slate-900 dark:text-white mt-1 mb-3">Serviços para iPad</h3>
+                    <p class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">Atendimento para iPad, iPad Air, iPad Pro e iPad mini. Os serviços são realizados em bancada técnica após avaliação e orçamento.</p>
+                    <p class="mt-4 text-xs font-semibold text-slate-500 dark:text-slate-400"><i class="fa-solid fa-truck mr-2 text-royal-700"></i>Retirada e devolução mediante agendamento.</p>
+                </article>
             </div>
         </div>
     </section>
@@ -831,11 +843,10 @@
                 </div>
             `).join('');
 
-            // 4. Renderiza Catálogo de Serviços com Filtro
-            const servicesGrid = document.getElementById('services-grid');
+            // 4. Preparação do WhatsApp e mensagem do orçamento
             const cleanNumber = SITE_CONFIG.whatsappNumber.replace(/\D/g, '');
 
-            function buildWhatsAppMessage({ device = "Dispositivo Apple", model = "Não especificado", service = "Outros serviços", isBancada = false }) {
+            function buildWhatsAppMessage({ device = "Dispositivo Apple", model = "Não especificado", service = "Outros serviços", isBancada = false, extraProblems = "" }) {
                 let extraNote = "";
                 if (device === "MacBook") {
                     extraNote = "\n• Observação MacBook: Atendimento a domicílio é apenas para troca de bateria e tela.";
@@ -850,72 +861,11 @@
                     `• Dispositivo: ${device}\n` +
                     `• Modelo selecionado: ${model}\n` +
                     `• Defeito / Serviço selecionado: ${service}` +
-                    extraNote
+                    (extraProblems ? `\n• Outros problemas relatados: ${extraProblems}` : "") +
+                    extraNote +
+                    `\n\nPor favor, gostaria de receber uma avaliação, orçamento e informação sobre disponibilidade/prazo. Obrigado!`
                 );
             }
-
-            function renderServices(filterCategory = 'Todos') {
-                const filtered = filterCategory === 'Todos'
-                    ? SITE_CONFIG.services
-                    : SITE_CONFIG.services.filter(s => s.category === filterCategory);
-
-                servicesGrid.innerHTML = filtered.map(service => {
-                    const isBancadaCard =
-                        service.category === "iPad" ||
-                        service.title.toLowerCase().includes("placa") ||
-                        service.badge.toLowerCase().includes("bancada");
-
-                    const msg = buildWhatsAppMessage({
-                        device: service.category,
-                        model: service.models,
-                        service: service.title,
-                        isBancada: isBancadaCard
-                    });
-
-                    return `
-                        <div class="group bg-white dark:bg-slate-900 rounded-3xl p-7 border border-slate-200/90 dark:border-slate-800 hover:border-royal-700/50 transition-all hover:shadow-xl hover:shadow-royal-700/5 flex flex-col justify-between">
-                            <div>
-                                <div class="flex items-center justify-between gap-2 mb-5">
-                                    <div class="w-12 h-12 rounded-2xl bg-royal-700/10 dark:bg-royal-500/15 text-royal-700 dark:text-royal-400 flex items-center justify-center group-hover:bg-royal-700 group-hover:text-white transition-colors">
-                                        <i class="fa-solid ${service.icon} text-xl"></i>
-                                    </div>
-                                    <span class="text-xs font-bold px-3 py-1 rounded-full bg-royal-50 dark:bg-royal-950 text-royal-700 dark:text-royal-300 border border-royal-200/70 dark:border-royal-800">
-                                        ${service.badge}
-                                    </span>
-                                </div>
-                                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400 dark:text-slate-500">${service.category}</span>
-                                <h3 class="font-display font-bold text-xl text-slate-900 dark:text-white mt-0.5 mb-2.5">
-                                    ${service.title}
-                                </h3>
-                                <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-5">
-                                    ${service.description}
-                                </p>
-                            </div>
-                            <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3">
-                                <span class="text-xs font-medium text-slate-500 dark:text-slate-400">${service.models}</span>
-                                <a href="https://wa.me/${cleanNumber}?text=${msg}" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-royal-700 hover:bg-royal-800 text-white text-xs font-bold transition-colors">
-                                    <span>Orçar</span>
-                                    <i class="fa-brands fa-whatsapp"></i>
-                                </a>
-                            </div>
-                        </div>
-                    `;
-                }).join('');
-            }
-
-            renderServices('Todos');
-
-            document.querySelectorAll('.filter-btn').forEach(btn => {
-                btn.addEventListener('click', () => {
-                    document.querySelectorAll('.filter-btn').forEach(b => {
-                        b.classList.remove('active', 'bg-royal-700', 'text-white', 'shadow-md', 'shadow-royal-700/20');
-                        b.classList.add('bg-white', 'dark:bg-slate-900', 'text-slate-700', 'dark:text-slate-300', 'border', 'border-slate-200', 'dark:border-slate-800');
-                    });
-                    btn.classList.add('active', 'bg-royal-700', 'text-white', 'shadow-md', 'shadow-royal-700/20');
-                    btn.classList.remove('bg-white', 'dark:bg-slate-900', 'text-slate-700', 'dark:text-slate-300', 'border', 'border-slate-200', 'dark:border-slate-800');
-                    renderServices(btn.getAttribute('data-filter'));
-                });
-            });
 
             // 5. Simulador Interativo "Monte seu orçamento" (Cada modelo separado individualmente)
             const simulatorData = {
@@ -966,8 +916,8 @@
                         }
                     ],
                     services: [
-                        { label: "Troca de Tela (Peça Premium)", requiresBancada: false },
-                        { label: "Troca de Bateria", requiresBancada: false },
+                        { label: "Troca de Tela — Tela Premium", requiresBancada: false },
+                        { label: "Troca de Bateria — Bateria Premium", requiresBancada: false },
                         { label: "Troca de Vidro Traseiro / Tampa", requiresBancada: false },
                         { label: "Conector / Dock de Carga", requiresBancada: false },
                         { label: "Câmera Frontal ou Traseira", requiresBancada: false },
@@ -1020,11 +970,21 @@
             const serviceSelect = document.getElementById('sim-service-select');
             const macNotice = document.getElementById('sim-macbook-notice');
             const bancadaNotice = document.getElementById('sim-bancada-notice');
+            const premiumNote = document.getElementById('sim-premium-note');
+            const multipleIssues = document.getElementById('sim-multiple-issues');
+            const extraIssuesWrap = document.getElementById('sim-extra-issues-wrap');
+            const extraIssuesInput = document.getElementById('sim-extra-issues');
+            multipleIssues.addEventListener('change', () => {
+                extraIssuesWrap.classList.toggle('hidden', !multipleIssues.checked);
+                if (!multipleIssues.checked) extraIssuesInput.value = '';
+            });
 
             function updateNotices() {
                 const deviceConfig = simulatorData[currentDevice];
                 const selectedIdx = serviceSelect.selectedIndex >= 0 ? serviceSelect.selectedIndex : 0;
                 const selectedServiceObj = deviceConfig.services[selectedIdx];
+                const selectedServiceLabel = selectedServiceObj ? selectedServiceObj.label : '';
+                premiumNote.classList.toggle('hidden', currentDevice !== 'iPhone' || !/tela|bateria/i.test(selectedServiceLabel));
 
                 // Aviso específico de MacBook a domicílio
                 if (currentDevice === 'MacBook') {
@@ -1079,12 +1039,14 @@
                 const exactModel = modelSelect.value;
                 const exactService = serviceSelect.value;
                 const isBancada = !bancadaNotice.classList.contains('hidden');
+                const extraProblems = multipleIssues.checked ? extraIssuesInput.value.trim() : '';
 
                 const message = buildWhatsAppMessage({
                     device: currentDevice,
                     model: exactModel,
                     service: exactService,
-                    isBancada
+                    isBancada,
+                    extraProblems
                 });
                 window.open(`https://wa.me/${cleanNumber}?text=${message}`, '_blank', 'noopener,noreferrer');
             }
